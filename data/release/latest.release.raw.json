@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1777812,
       "digest": "sha256:7b2f524dce0a66f452e28c9d74f9ad3173c0a2459626b181357657d96c1608f4",
-      "download_count": 42503,
+      "download_count": 42619,
       "created_at": "2026-08-01T08:10:29Z",
       "updated_at": "2026-08-01T08:10:29Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-aarch64-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1743778,
       "digest": "sha256:f5bcdb8ff01bb7f9c5fae90f75af8bf6413393ecbcfc9cad773980b89ba00492",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-08-01T08:10:34Z",
       "updated_at": "2026-08-01T08:10:34Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-arm-linux-gnueabihf.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1714089,
       "digest": "sha256:628d37a22bb2c10daaaacb880c4de3c57b9d6bd8589c52027128bf300c052c37",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-08-01T08:10:26Z",
       "updated_at": "2026-08-01T08:10:26Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-armv7-linux-gnueabihf.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1626817,
       "digest": "sha256:020472223ec771d94185d877b7f93d667641157bf1c48db22aecaa62cd701e5d",
-      "download_count": 67,
+      "download_count": 68,
       "created_at": "2026-08-01T08:09:14Z",
       "updated_at": "2026-08-01T08:09:14Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-x86_64-apple-darwin.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1824715,
       "digest": "sha256:c65463fe93947ef0f14405a61a1428877801f7aa884db29b71a58b21d83fe80b",
-      "download_count": 5311,
+      "download_count": 5386,
       "created_at": "2026-08-01T08:10:31Z",
       "updated_at": "2026-08-01T08:10:31Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.0.2/killport-x86_64-linux-gnu.tar.gz"
