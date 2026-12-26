@@ -14,15 +14,15 @@ x install killport
 
 ## 代码洞察
 
-合计: **3,294** 行代码（覆盖前 5 种语言、共 **25** 个文件）。
+合计: **3,338** 行代码（覆盖前 5 种语言、共 **26** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 3,156 | 163 | 515 | 15 |
-| Sh | 71 | 21 | 18 | 2 |
+| Sh | 115 | 31 | 31 | 3 |
 | Toml | 45 | 3 | 6 | 1 |
 | Yaml | 22 | 0 | 3 | 1 |
-| Markdown | 0 | 462 | 149 | 6 |
+| Markdown | 0 | 468 | 152 | 6 |
 
 ## 源代码
 
@@ -31,8 +31,8 @@ x install killport
 
 ## 发布
 
-- **最新版本**: `v2.0.3` (2026-12-23)
-- **最近提交**: 2026-12-23
+- **最新版本**: `v2.0.4` (2026-12-25)
+- **最近提交**: 2026-12-25
 - **Release 含资产**: 10 个
 
 ## 流行度
@@ -41,33 +41,33 @@ x install killport
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 39 · **开放 PR**: 2 · **已关闭 issue**: 14 · **开放 issue**: 1 · **提交数**: 171
+- **发布数**: 15 · **已合并 PR**: 40 · **开放 PR**: 2 · **已关闭 issue**: 14 · **开放 issue**: 1 · **提交数**: 172
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 1 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-26 | 1 | 1 | 2 | 0 | 0 | 1 |
-| 90d | 2026-09-26 | 1 | 1 | 2 | 0 | 0 | 1 |
-| last180d | 2026-06-28 | 3 | 12 | 2 | 0 | 0 | 21 |
-| 360d | 2025-12-30 | 4 | 12 | 2 | 0 | 0 | 41 |
-| last720d | 2025-01-04 | 4 | 12 | 2 | 0 | 0 | 44 |
+| 30d | 2026-11-26 | 2 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-27 | 2 | 2 | 2 | 0 | 0 | 2 |
+| 90d | 2026-09-27 | 2 | 2 | 2 | 0 | 0 | 2 |
+| last180d | 2026-06-29 | 4 | 13 | 2 | 0 | 0 | 22 |
+| 360d | 2025-12-31 | 5 | 13 | 2 | 0 | 0 | 42 |
+| last720d | 2025-01-05 | 5 | 13 | 2 | 0 | 0 | 45 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [killport-aarch64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-aarch64-apple-darwin.tar.gz) | 1.5 MiB | `native/darwin/arm64` |
-| [killport-aarch64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-aarch64-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/arm64/glibc` |
-| [killport-arm-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-arm-linux-gnueabihf.tar.gz) | 1.7 MiB | `native/linux/arm/glibc` |
-| [killport-armv7-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-armv7-linux-gnueabihf.tar.gz) | 1.6 MiB | `native/linux/arm/glibc` |
-| [killport-i686-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-i686-linux-gnu.tar.gz) | 1.9 MiB | `native/linux/x86/glibc` |
-| [killport-powerpc64le-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-powerpc64le-linux-gnu.tar.gz) | 2.2 MiB | `native/unknown` |
-| [killport-s390x-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-s390x-linux-gnu.tar.gz) | 1.8 MiB | `native/unknown` |
-| [killport-x86_64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-x86_64-apple-darwin.tar.gz) | 1.6 MiB | `native/darwin/x64` |
-| [killport-x86_64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-x86_64-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x64/glibc` |
-| [killport-x86_64-pc-windows-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.3/killport-x86_64-pc-windows-gnu.tar.gz) | 2.8 MiB | `native/win/x64` |
+| [killport-aarch64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-aarch64-apple-darwin.tar.gz) | 1.5 MiB | `native/darwin/arm64` |
+| [killport-aarch64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-aarch64-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/arm64/glibc` |
+| [killport-arm-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-arm-linux-gnueabihf.tar.gz) | 1.7 MiB | `native/linux/arm/glibc` |
+| [killport-armv7-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-armv7-linux-gnueabihf.tar.gz) | 1.7 MiB | `native/linux/arm/glibc` |
+| [killport-i686-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-i686-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x86/glibc` |
+| [killport-powerpc64le-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-powerpc64le-linux-gnu.tar.gz) | 2.2 MiB | `native/unknown` |
+| [killport-s390x-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-s390x-linux-gnu.tar.gz) | 1.8 MiB | `native/unknown` |
+| [killport-x86_64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-apple-darwin.tar.gz) | 1.6 MiB | `native/darwin/x64` |
+| [killport-x86_64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x64/glibc` |
+| [killport-x86_64-pc-windows-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-pc-windows-gnu.tar.gz) | 1.4 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ killport 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:19:37Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:07:05Z._
