@@ -14,15 +14,14 @@ x install killport
 
 ## Code insight
 
-Total: **3,338** lines of code across **26** files in the top 5 languages.
+Total: **8,620** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,156 | 163 | 515 | 15 |
-| Sh | 115 | 31 | 31 | 3 |
-| Toml | 45 | 3 | 6 | 1 |
-| Yaml | 22 | 0 | 3 | 1 |
-| Markdown | 0 | 468 | 152 | 6 |
+| Rust | 8,413 | 442 | 803 | 23 |
+| Sh | 119 | 33 | 31 | 3 |
+| Toml | 88 | 7 | 17 | 1 |
+| Markdown | 0 | 593 | 187 | 6 |
 
 ## Source
 
@@ -31,43 +30,44 @@ Total: **3,338** lines of code across **26** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.4` (2026-12-25)
-- **Last commit**: 2026-12-25
-- **Assets in release**: 10
+- **Latest**: `v2.1.0` (2026-12-26)
+- **Last commit**: 2026-12-26
+- **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 1,843 · **Forks**: 44 · **Open issues**: 15 · **Contributors**: 9
+- **Stars**: 1,844 · **Forks**: 44 · **Open issues**: 15 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 40 · **Open PRs**: 2 · **Closed issues**: 14 · **Open issues**: 1 · **Commits**: 172
+- **Releases**: 16 · **Merged PRs**: 41 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 173
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-27 | 2 | 2 | 2 | 0 | 0 | 2 |
-| 90d | 2026-09-27 | 2 | 2 | 2 | 0 | 0 | 2 |
-| last180d | 2026-06-29 | 4 | 13 | 2 | 0 | 0 | 22 |
-| 360d | 2025-12-31 | 5 | 13 | 2 | 0 | 0 | 42 |
-| last720d | 2025-01-05 | 5 | 13 | 2 | 0 | 0 | 45 |
+| 30d | 2026-11-27 | 3 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-28 | 3 | 3 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-28 | 3 | 3 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-30 | 5 | 14 | 0 | 0 | 0 | 12 |
+| 360d | 2026-01-01 | 6 | 14 | 0 | 0 | 0 | 43 |
+| last720d | 2025-01-06 | 6 | 14 | 0 | 0 | 0 | 46 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [killport-aarch64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-aarch64-apple-darwin.tar.gz) | 1.5 MiB | `native/darwin/arm64` |
-| [killport-aarch64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-aarch64-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/arm64/glibc` |
-| [killport-arm-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-arm-linux-gnueabihf.tar.gz) | 1.7 MiB | `native/linux/arm/glibc` |
-| [killport-armv7-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-armv7-linux-gnueabihf.tar.gz) | 1.7 MiB | `native/linux/arm/glibc` |
-| [killport-i686-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-i686-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x86/glibc` |
-| [killport-powerpc64le-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-powerpc64le-linux-gnu.tar.gz) | 2.2 MiB | `native/unknown` |
-| [killport-s390x-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-s390x-linux-gnu.tar.gz) | 1.8 MiB | `native/unknown` |
-| [killport-x86_64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-apple-darwin.tar.gz) | 1.6 MiB | `native/darwin/x64` |
-| [killport-x86_64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-linux-gnu.tar.gz) | 1.8 MiB | `native/linux/x64/glibc` |
-| [killport-x86_64-pc-windows-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.0.4/killport-x86_64-pc-windows-gnu.tar.gz) | 1.4 MiB | `native/win/x64` |
+| [killport-aarch64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-aarch64-apple-darwin.tar.gz) | 804.3 KiB | `native/darwin/arm64` |
+| [killport-aarch64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-aarch64-linux-gnu.tar.gz) | 920.2 KiB | `native/linux/arm64/glibc` |
+| [killport-arm-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-arm-linux-gnueabihf.tar.gz) | 966.4 KiB | `native/linux/arm/glibc` |
+| [killport-armv7-linux-gnueabihf.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-armv7-linux-gnueabihf.tar.gz) | 945.9 KiB | `native/linux/arm/glibc` |
+| [killport-i686-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-i686-linux-gnu.tar.gz) | 997.8 KiB | `native/linux/x86/glibc` |
+| [killport-powerpc64le-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-powerpc64le-linux-gnu.tar.gz) | 1.0 MiB | `native/unknown` |
+| [killport-s390x-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-s390x-linux-gnu.tar.gz) | 909.0 KiB | `native/unknown` |
+| [killport-x86_64-apple-darwin.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-apple-darwin.tar.gz) | 873.6 KiB | `native/darwin/x64` |
+| [killport-x86_64-linux-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-linux-gnu.tar.gz) | 976.1 KiB | `native/linux/x64/glibc` |
+| [killport-x86_64-pc-windows-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-pc-windows-gnu.tar.gz) | 853.3 KiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/jkfran/killport/releases/download/v2.1.0/SHA256SUMS) | 1013 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for killport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:07:05Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:56:21Z._
