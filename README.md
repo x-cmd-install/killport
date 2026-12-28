@@ -36,7 +36,7 @@ Total: **8,620** lines of code across **33** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,844 · **Forks**: 44 · **Open issues**: 15 · **Contributors**: 9
+- **Stars**: 1,846 · **Forks**: 44 · **Open issues**: 15 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **8,620** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-28 | 3 | 3 | 0 | 0 | 0 | 3 |
-| 90d | 2026-09-28 | 3 | 3 | 0 | 0 | 0 | 3 |
-| last180d | 2026-06-30 | 5 | 14 | 0 | 0 | 0 | 12 |
-| 360d | 2026-01-01 | 6 | 14 | 0 | 0 | 0 | 43 |
-| last720d | 2025-01-06 | 6 | 14 | 0 | 0 | 0 | 46 |
+| 30d | 2026-11-28 | 3 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-29 | 3 | 3 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-29 | 3 | 3 | 0 | 0 | 0 | 3 |
+| last180d | 2026-07-01 | 5 | 14 | 0 | 0 | 0 | 12 |
+| 360d | 2026-01-02 | 6 | 14 | 0 | 0 | 0 | 43 |
+| last720d | 2025-01-07 | 6 | 14 | 0 | 0 | 0 | 46 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for killport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:56:21Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:51:51Z._
