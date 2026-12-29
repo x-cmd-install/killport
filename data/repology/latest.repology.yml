@@ -42,7 +42,7 @@
 - repo: homebrew
   srcname: killport
   visiblename: killport
-  version: 2.0.2
+  version: 2.1.0
   origversion: null
   status: newest
   summary: Command-line tool to kill processes listening on a specific port
@@ -86,7 +86,7 @@
   visiblename: killport
   version: 2.0.2
   origversion: null
-  status: newest
+  status: outdated
   summary: kill processes running on a specified port
   maintainers:
     - mcalhoun@macports
@@ -155,7 +155,7 @@
   visiblename: killport
   version: 2.0.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line tool to easily kill processes running on a specified port
   maintainers:
     - tbutter@gmail.com
@@ -164,9 +164,9 @@
 - repo: nix_unstable
   srcname: killport
   visiblename: killport
-  version: 2.0.2
+  version: 2.0.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line tool to easily kill processes running on a specified port
   maintainers:
     - tbutter@gmail.com
@@ -182,9 +182,33 @@
   visiblename: killport
   version: 2.0.2
   origversion: 2.0.2-1.3
-  status: newest
+  status: outdated
   summary: A tool to easily kill processes running on a specified port
   licenses:
     - MIT
   categories:
     - System/Console
+- repo: vaur
+  srcname: killport
+  binname: killport
+  visiblename: killport
+  version: 1.0.0
+  origversion: 1.0.0-1
+  status: outdated
+  summary: Forcefully kill a process listening on a specified port
+  maintainers:
+    - fayez-nazzal@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: killport-bin
+  binname: killport-bin
+  visiblename: killport-bin
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: outdated
+  summary: Easily kill processes running on a specified port
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
