@@ -46,12 +46,12 @@ Total: **8,620** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-30 | 3 | 3 | 0 | 0 | 0 | 3 |
-| 90d | 2026-09-30 | 3 | 3 | 0 | 0 | 0 | 3 |
-| last180d | 2026-07-02 | 5 | 14 | 0 | 0 | 0 | 12 |
-| 360d | 2026-01-03 | 6 | 14 | 0 | 0 | 0 | 43 |
-| last720d | 2025-01-08 | 6 | 14 | 0 | 0 | 0 | 46 |
+| 30d | 2026-11-30 | 3 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-31 | 3 | 3 | 0 | 0 | 0 | 3 |
+| 90d | 2026-10-01 | 3 | 3 | 0 | 0 | 0 | 3 |
+| last180d | 2026-07-03 | 5 | 14 | 0 | 0 | 0 | 12 |
+| 360d | 2026-01-04 | 6 | 14 | 0 | 0 | 0 | 43 |
+| last720d | 2025-01-09 | 6 | 14 | 0 | 0 | 0 | 46 |
 
 ## Release assets
 
@@ -69,16 +69,6 @@ Total: **8,620** lines of code across **33** files in the top 5 languages.
 | [killport-x86_64-pc-windows-gnu.tar.gz](https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-pc-windows-gnu.tar.gz) | 853.3 KiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/jkfran/killport/releases/download/v2.1.0/SHA256SUMS) | 1013 B | `other` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/killport). **1** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.1.0` | ✅ latest |
-| Nix unstable | `2.0.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.0.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for killport lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `killport` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +78,4 @@ Install metadata for killport lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:19:41Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:43:37Z._
