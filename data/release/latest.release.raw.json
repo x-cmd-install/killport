@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 823558,
       "digest": "sha256:1dc28ae9705f68101a109bc2d3cef7dc4172946df639acf227eabd09e219ce02",
-      "download_count": 47,
+      "download_count": 49,
       "created_at": "2026-12-26T21:19:25Z",
       "updated_at": "2026-12-26T21:19:26Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.1.0/killport-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 942250,
       "digest": "sha256:9f7cba920c50dee79863e41824264aa16e93cdaa304a71c532bfdd658de82c9a",
-      "download_count": 2458,
+      "download_count": 2467,
       "created_at": "2026-12-26T21:19:25Z",
       "updated_at": "2026-12-26T21:19:27Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.1.0/killport-aarch64-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 894536,
       "digest": "sha256:05ec258b3c4e882dbbad89e9fe00a77e5f62ff1f0637f98cf33825e502268c9d",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-26T21:19:26Z",
       "updated_at": "2026-12-26T21:19:27Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-apple-darwin.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 999504,
       "digest": "sha256:bf4a14b4b6c97e51a67cbc1366bafe3db7803f650383858cbbc6cda010c4d56b",
-      "download_count": 360,
+      "download_count": 379,
       "created_at": "2026-12-26T21:19:27Z",
       "updated_at": "2026-12-26T21:19:28Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 873824,
       "digest": "sha256:58dd0ea7fd6f0d407af723834714356e204dca270a4c1cb1b2867a2c35e5ba67",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-26T21:19:27Z",
       "updated_at": "2026-12-26T21:19:28Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.1.0/killport-x86_64-pc-windows-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1013,
       "digest": "sha256:d632d8bccf11ff3c1de8784ab882c03d8588167fe61468884e82d14c2034e691",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-26T21:19:27Z",
       "updated_at": "2026-12-26T21:19:28Z",
       "browser_download_url": "https://github.com/jkfran/killport/releases/download/v2.1.0/SHA256SUMS"
